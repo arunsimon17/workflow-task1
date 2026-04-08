@@ -1,0 +1,10 @@
+name: 03-Branch-Filter
+on:
+  push:
+    branches: [task-03]
+
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Main branch only"

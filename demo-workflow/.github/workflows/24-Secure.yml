@@ -1,0 +1,10 @@
+name: 24-Secure
+on:
+  push:
+    branches: [task-24]
+
+jobs:
+  secure:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Secure API call ready - configure TOKEN secret in GitHub settings"

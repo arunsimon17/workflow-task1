@@ -1,0 +1,14 @@
+name: 26-Fail-Fast
+on:
+  push:
+    branches: [task-26]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix:
+        node: [16,18]
+    steps:
+      - run: echo "Testing"

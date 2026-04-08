@@ -1,0 +1,14 @@
+name: 11-Matrix
+on:
+  push:
+    branches: [task-11]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [16,18,20]
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Node ${{ matrix.node }}"

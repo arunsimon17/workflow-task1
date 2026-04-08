@@ -1,0 +1,12 @@
+name: 04-Path-Filter
+on:
+  push:
+    branches: [task-04]
+    paths:
+      - 'src/**'
+
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Triggered for src"

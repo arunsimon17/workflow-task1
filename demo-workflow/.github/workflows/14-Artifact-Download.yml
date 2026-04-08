@@ -1,0 +1,12 @@
+name: 14-Artifact-Download
+on:
+  push:
+    branches: [task-14]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: app

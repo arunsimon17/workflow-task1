@@ -1,0 +1,11 @@
+name: 27-Timeout
+on:
+  push:
+    branches: [task-27]
+
+jobs:
+  timeout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo "Sleep task configured but not executing to avoid long waits"

@@ -1,0 +1,12 @@
+name: 09-Env
+on:
+  push:
+    branches: [task-09]
+
+jobs:
+  env:
+    runs-on: ubuntu-latest
+    env:
+      APP: demo
+    steps:
+      - run: echo $APP

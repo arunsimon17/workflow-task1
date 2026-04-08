@@ -1,0 +1,11 @@
+name: 15-Conditional
+on:
+  push:
+    branches: [task-15]
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/task-15'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Deploy"
